@@ -22,5 +22,3 @@ open index.html
 ```
 
 An experiment, not a product. No support, no roadmap.
-
-
