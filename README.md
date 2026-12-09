@@ -7,8 +7,8 @@
 <p align="center">The figures of IRENA WETO 2026, redrawn as an interactive page.</p>
 
 <p align="center">
-  <a href="https://electrifysimon.github.io/weto-charts/"><img alt="live" src="https://img.shields.io/badge/live-open-FFB020?style=flat-square&labelColor=0E1116"></a>
-  <img alt="licence" src="https://img.shields.io/badge/licence-MIT-9AA3AD?style=flat-square&labelColor=0E1116">
+  <a href="https://electrifysimon.github.io/weto-charts/"><img alt="live" src="https://img.shields.io/badge/live-open-FFB020?style=flat-square&labelColor=3A434E"></a>
+  <img alt="licence" src="https://img.shields.io/badge/licence-MIT-2A323C?style=flat-square&labelColor=3A434E">
 </p>
 
 The charts of *World Energy Transition Outlook 2026: 1.5C Pathway* (October 2026), in report order and chapter by chapter, on the design tokens of the DashDist shell.
